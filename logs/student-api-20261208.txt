@@ -1,0 +1,21 @@
+2026-12-08 20:38:31.938 +05:30 [INF] Now listening on: https://localhost:7126
+2026-12-08 20:38:32.104 +05:30 [INF] Now listening on: http://localhost:5279
+2026-12-08 20:38:32.468 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-08 20:38:32.534 +05:30 [INF] Hosting environment: Development
+2026-12-08 20:38:32.544 +05:30 [INF] Content root path: D:\Nandha Kishore HclAssessment\StudentDirectoryLoggingAPI
+2026-12-08 20:39:15.398 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5279/api/students/1 - application/json 114
+2026-12-08 20:39:15.709 +05:30 [INF] HTTP GET /api/students/1 responded 307 in 10.1921 ms
+2026-12-08 20:39:15.760 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5279/api/students/1 - 307 0 null 429.0122ms
+2026-12-08 20:39:16.160 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7126/api/students/1 - application/json 114
+2026-12-08 20:39:16.319 +05:30 [INF] Executing endpoint 'StudentDirectoryEFAPI.Controllers.StudentsController.GetStudentById (StudentDirectoryLoggingAPI)'
+2026-12-08 20:39:16.481 +05:30 [INF] Route matched with {action = "GetStudentById", controller = "Students"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetStudentById(Int32) on controller StudentDirectoryEFAPI.Controllers.StudentsController (StudentDirectoryLoggingAPI).
+2026-12-08 20:39:25.951 +05:30 [INF] Executed DbCommand (401ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Department], [s].[Name]
+FROM [Students] AS [s]
+WHERE [s].[Id] = @p
+2026-12-08 20:39:26.055 +05:30 [WRN] Student with ID 1 was not found
+2026-12-08 20:39:26.100 +05:30 [INF] Executing NotFoundObjectResult, writing value of type 'System.String'.
+2026-12-08 20:39:26.132 +05:30 [INF] Executed action StudentDirectoryEFAPI.Controllers.StudentsController.GetStudentById (StudentDirectoryLoggingAPI) in 9632.0265ms
+2026-12-08 20:39:26.138 +05:30 [INF] Executed endpoint 'StudentDirectoryEFAPI.Controllers.StudentsController.GetStudentById (StudentDirectoryLoggingAPI)'
+2026-12-08 20:39:26.154 +05:30 [INF] HTTP GET /api/students/1 responded 404 in 9855.6464 ms
+2026-12-08 20:39:26.205 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7126/api/students/1 - 404 null text/plain; charset=utf-8 10045.8716ms
